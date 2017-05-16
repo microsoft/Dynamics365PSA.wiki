@@ -3,3 +3,7 @@ Important: These samples provide examples of applications that can be used to en
 
 Screenshots
 ![Timelistpage](https://github.com/Microsoft/Dynamics365PSA/blob/master/time%20list%20page%20screenshot.png)
+![Timedetails](https://github.com/Microsoft/Dynamics365PSA/blob/master/time%20details%20screenshot.png)
+![Expenselistpage](https://github.com/Microsoft/Dynamics365PSA/blob/master/expense%20list%20page%20screenshot.png)
+![Expensedetails](https://github.com/Microsoft/Dynamics365PSA/blob/master/expense%20details%20screenshot.png)
+
